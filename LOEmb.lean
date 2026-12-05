@@ -7,3 +7,8 @@ import LOEmb.Laver
 import LOEmb.Round14.Invariance
 import LOEmb.Round15.Normalization
 import LOEmb.Round16.LavDec
+import LOEmb.Round17.ConeOrder
+import LOEmb.Round17.ConeCap
+import LOEmb.Round17.Regroup
+import LOEmb.Round17.RegroupMinimal
+import LOEmb.Round17.RegroupP1
