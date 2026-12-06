@@ -12,3 +12,5 @@ import LOEmb.Round17.ConeCap
 import LOEmb.Round17.Regroup
 import LOEmb.Round17.RegroupMinimal
 import LOEmb.Round17.RegroupP1
+import LOEmb.Round18.WordThmA
+import LOEmb.Round18.Bracket
