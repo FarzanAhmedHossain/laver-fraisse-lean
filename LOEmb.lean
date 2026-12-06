@@ -14,3 +14,8 @@ import LOEmb.Round17.RegroupMinimal
 import LOEmb.Round17.RegroupP1
 import LOEmb.Round18.WordThmA
 import LOEmb.Round18.Bracket
+import LOEmb.Round19.Cancel
+import LOEmb.Round19.CancelClosure
+import LOEmb.Round19.CancelWCI
+import LOEmb.Round19.Reals
+import LOEmb.Round19.RealsCap
